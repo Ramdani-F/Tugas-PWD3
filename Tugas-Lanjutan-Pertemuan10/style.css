@@ -1,0 +1,26 @@
+body { font-family: Arial, sans-serif; background: #f4f6f8; margin: 0; padding: 30px; }
+.box { max-width: 900px; margin: auto; background: #fff; padding: 24px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+h1, h2 { margin-top: 0; }
+table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; }
+th { background: #2e7d32; color: #fff; }
+tr:nth-child(even) { background: #f9f9f9; }
+.btn { display: inline-block; padding: 6px 12px; border-radius: 4px; text-decoration: none; color: #fff; border: 0; cursor: pointer; font-size: 14px; }
+.btn-tambah { background: #1565c0; }
+.btn-edit { background: #f9a825; }
+.btn-hapus { background: #c62828; }
+.btn-simpan { background: #2e7d32; }
+label { display: block; margin-top: 12px; font-weight: bold; }
+input { width: 100%; padding: 8px; box-sizing: border-box; margin-top: 4px; }
+input[readonly] { background: #eee; }
+
+/* Login / register */
+.auth { max-width: 400px; margin-top: 40px; }
+.alert { padding: 10px 12px; border-radius: 4px; margin-bottom: 12px; font-size: 14px; }
+.alert-error { background: #fdecea; color: #b71c1c; border: 1px solid #f5c6cb; }
+.alert-ok { background: #e8f5e9; color: #1b5e20; border: 1px solid #c8e6c9; }
+
+/* Topbar & tombol hapus dalam form */
+.topbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+td.aksi { white-space: nowrap; }
+td.aksi form { display: inline; }
